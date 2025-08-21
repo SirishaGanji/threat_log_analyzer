@@ -1,0 +1,7 @@
+Timestamp	SourceIP	DestinationIP	EventType	Severity	Message
+8/20/25 10:01	192.168.1.100	10.0.0.5	Failed Login	LOW	User failed login attempt
+8/20/25 10:05	192.168.1.100	8.8.8.8	DNS Query	NORMAL	Resolved domain example.com
+8/20/25 10:10	192.168.1.200	10.0.0.28	Malware Signature	HIGH	Detected malicious payload
+8/20/25 10:15	192.168.1.150	10.0.0.12	Port Scan	MEDIUM	Multiple port scans detected
+8/20/25 10:18	192.168.1.120	10.0.0.20	Data Exfiltration	HIGH	Suspected data leak over DNS
+8/20/25 10:30	192.168.1.105	10.0.0.99	Privilege Escalation	HIGH	User escalated privileges to root
